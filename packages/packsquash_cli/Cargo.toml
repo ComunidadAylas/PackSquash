@@ -85,7 +85,7 @@ mimalloc = {
 
 [target."cfg(windows)".dependencies]
 winapi-util = "0.1.11"
-windows-sys = { version = "0.61.2", features = ["Win32_System_Console"] }
+windows-sys = { version = "0.101.0", features = ["Win32_System_Console"] }
 
 [lints]
 workspace = true
